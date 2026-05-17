@@ -1,0 +1,4 @@
+Experiment,Hidden Layers,Neurons,Learning Rate,Batch Size,Epochs,Accuracy
+Exp 1,1,16,0.001,32,50,89%
+Exp 2,2,32,0.001,16,75,92%
+Exp 3,3,64,0.01,32,100,90%
